@@ -115,7 +115,7 @@ Notebook 开头的样例、字段类型和规模检查用于确认：时间解�
 └── processed_events.csv        
 ```
 
-[查看已执行的完整 HTML Notebook](Markdown_output/main.html)。其中包含交互组件和静态图，建议下载后用浏览器打开；GitHub 页面本身不一定会执行其中的 JavaScript。
+[查看已执行的完整 HTML Notebook](main.html)。其中包含交互组件和静态图，建议下载后用浏览器打开；GitHub 页面本身不一定会执行其中的 JavaScript。
 
 
 ### 4.3 运行步骤
