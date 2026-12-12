@@ -1,0 +1,17 @@
+.DS_Store
+**/.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# Jupyter / Python 缓存
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 本地原始数据与中间产物（按需保留）
+ali-cloud-dataset.csv
+processed_events.csv
